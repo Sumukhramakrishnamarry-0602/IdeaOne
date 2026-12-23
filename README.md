@@ -1,9 +1,9 @@
 # IdeaOne
-I started IdeaOne because I noticed that many great brands looked weak online. They had strong ideas, but their websites, content, and digital presence didn’t reflect their actual value. I wanted to build something that brought all of that together — strategy, design, content, and growth systems — into one premium service.
+IdeaOne is a UAE-based content marketing and personal branding agency helping local businesses and independent founders show up consistently online. The monthly process covers positioning, batch shoots, editing, weekly publishing, and a review of meaningful outcomes.
 
-IdeaOne was created to help ambitious businesses and creators show up online with clarity, confidence, and credibility. We don’t just make things look good — we help brands convert attention into real business growth.
+The site presents two audiences—local businesses and individuals—and three packages priced in AED. The founders are based in the Sharjah–Dubai corridor.
 
-Live site: https://idea-one-ecru.vercel.app/
+Live site: https://ideaone.studio/
 
 ## Vercel deployment
 The contact form posts to /api/contact and is ready for Vercel serverless deployment.

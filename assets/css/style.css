@@ -178,6 +178,8 @@ p{ margin:0; color:var(--text-mute); }
 .grid-2{ grid-template-columns:repeat(2,1fr); }
 .grid-3{ grid-template-columns:repeat(3,1fr); }
 .grid-4{ grid-template-columns:repeat(4,1fr); }
+.problem-grid{ grid-template-columns:repeat(4,1fr); }
+.workflow-grid{ grid-template-columns:repeat(3,1fr); }
 
 /* ==========================================================================
    Buttons
@@ -269,6 +271,7 @@ p{ margin:0; color:var(--text-mute); }
 .hero__grid{ display:grid; grid-template-columns:1.05fr .95fr; gap:clamp(2rem,5vw,4rem); align-items:center; }
 .hero__copy .eyebrow{ margin-bottom:1.4rem; }
 .hero h1{ margin-bottom:1.2rem; }
+.hero h1.hero__headline{ font-size:clamp(2.25rem,3.5vw,3.5rem); }
 .hero h1 .line{ display:block; }
 .hero h1 .line--red{ color:var(--red); -webkit-text-stroke:2px var(--ink); }
 .hero .lede{ margin-bottom:2.2rem; font-size:1.2rem; }
@@ -747,7 +750,7 @@ p{ margin:0; color:var(--text-mute); }
    Responsive
    ========================================================================== */
 @media (max-width:1080px){
-  .pillars,.testimonials,.case-grid,.blog-grid,.mv-grid{ grid-template-columns:repeat(2,1fr); }
+  .pillars,.testimonials,.case-grid,.blog-grid,.mv-grid,.problem-grid,.workflow-grid{ grid-template-columns:repeat(2,1fr); }
   .stats-bar .grid{ grid-template-columns:repeat(2,1fr); gap:1.6rem 1rem; }
   .stat{ border-left:none; padding-left:0; border-top:3px solid var(--ink); padding-top:1rem; }
   .stat:first-child{ border-top:none; padding-top:0; }
@@ -777,7 +780,7 @@ p{ margin:0; color:var(--text-mute); }
   .hero__grid,.page-hero__grid,.founder,.contact-grid,.blog-feature{ grid-template-columns:1fr; }
   .hero__visual{ order:-1; }
   .page-hero__grid{ gap:1.5rem; }
-  .pillars,.testimonials,.case-grid,.blog-grid,.mv-grid,.pricing-grid{ grid-template-columns:1fr; }
+  .pillars,.testimonials,.case-grid,.blog-grid,.mv-grid,.pricing-grid,.problem-grid,.workflow-grid{ grid-template-columns:1fr; }
   .stats-bar .grid{ grid-template-columns:repeat(2,1fr); }
   .form-row{ grid-template-columns:1fr; }
   .cta-band{ flex-direction:column; align-items:flex-start; text-align:left; }
