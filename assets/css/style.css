@@ -3,7 +3,7 @@
    Palette: Tangerine #FF551F · Vermilion #FF3B00 · Marigold #F9AE2C · Ink
    ========================================================================== */
 
-@import url('https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Serif:ital@0;1&family=Jost:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap');
 
 :root{
   /* ---- Core palette ---- */
@@ -31,9 +31,9 @@
   --border-ink: var(--ink);
 
   /* ---- Type ---- */
-  --font-display: 'Anton', 'Arial Narrow', sans-serif;
-  --font-body:    'Space Grotesk', -apple-system, sans-serif;
-  --font-mark:    'Instrument Serif', Georgia, serif;
+  --font-display: 'Cayento', 'Anton', Impact, 'Arial Black', sans-serif;
+  --font-body:    'ITC Avant Garde Gothic', 'Avant Garde', 'Century Gothic', 'Jost', sans-serif;
+  --font-mark:    'Symphony', 'Instrument Serif', Georgia, serif;
   --font-mono:    'JetBrains Mono', monospace;
 
   /* ---- Layout ---- */
