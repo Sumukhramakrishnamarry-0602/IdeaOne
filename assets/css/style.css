@@ -383,7 +383,12 @@ p{ margin:0; color:var(--text-mute); }
 
 .marquee--reverse .marquee__track{ animation-direction:reverse; }
 .marquee--tagline{ background:var(--red); }
-.marquee--tagline .marquee__item{ color:var(--white); -webkit-text-stroke:1px var(--ink); }
+.marquee--tagline .marquee__item{
+  font-family:system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-weight:700;
+  color:var(--white);
+  -webkit-text-stroke:0;
+}
 .marquee--tagline .marquee__item::before{ color:var(--ink); }
 
 .badges-head{ text-align:center; margin-bottom:1.6rem; }
