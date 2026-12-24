@@ -881,9 +881,10 @@ p,.lede{ color:var(--text-mute); }
 .logo{ font-size:1rem; min-width:100px; }
 .logo .mark-icon,.logo span{ display:none; }
 .logo::before{
-  content:""; display:block; width:104px; height:44px; flex-shrink:0;
+  content:""; display:block; width:120px; height:62px; flex-shrink:0;
   background:url("../img/ideaone-logo.svg") center/contain no-repeat;
 }
+.footer__brand .logo::before{ width:140px; height:72px; }
 .nav__links{
   padding:.42rem; gap:.25rem; border:1px solid rgba(255,255,255,.09);
   border-radius:999px; background:rgba(255,255,255,.055);
@@ -1077,7 +1078,8 @@ p,.lede{ color:var(--text-mute); }
     color:var(--white); padding:1rem 1.5rem;
   }
   .nav__links .mobile-cta:hover{ background:var(--red-deep); }
-  .logo::before{ width:90px; height:40px; }
+  .logo::before{ width:104px; height:54px; }
+  .footer__brand .logo::before{ width:124px; height:64px; }
 }
 @media(max-width:620px){
   .stats-bar{ margin-inline:1rem; }

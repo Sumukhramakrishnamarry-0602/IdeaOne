@@ -1,8 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 450" role="img" aria-label="IdeaOne">
-  <path d="M802 0h98L786 49Z" fill="#F9AE2C"/>
-  <path d="M95 405 145 389 95 450Z" fill="#FF551F"/>
-  <path d="M246 210c-26 9-60 45-86 82-29 42-27 72 3 77 30 5 75-27 133-66" fill="none" stroke="#FF551F" stroke-width="25" stroke-linecap="round"/>
-  <circle cx="329" cy="141" r="19" fill="#FF551F"/>
-  <text x="278" y="352" fill="#FF551F" font-family="Cayento, 'Bowlby One', Anton, Impact, 'Arial Black', sans-serif" font-size="278" font-weight="900" letter-spacing="-22">dea</text>
-  <path d="M756 190c62-15 101-48 128-107 4-9 8-25 15-26 9-1 10 9 6 22l-77 281c-5 18-12 30-25 29-11-1-12-9-7-24l66-199c-27 30-57 47-83 50-18 2-29-7-28-17 1-5 3-8 5-9Z" fill="#FFFCF8"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="95 39 235 120" role="img" aria-labelledby="title">
+  <title id="title">IdeaOne</title>
+  <rect x="95" y="39" width="235" height="120" fill="#000"/>
+  <path d="m104 145 14-1-14 10Z" fill="#F9AE2C"/>
+  <path d="M144 89c-10 3-22 14-29 27-7 12-6 19 1 19 9 0 22-10 40-22" fill="none" stroke="#FF551F" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="165" cy="67" r="4" fill="#FF551F"/>
+  <path fill="#FF551F" fill-rule="evenodd" d="M190 67h21v64h-21v-6c-5 6-11 9-18 8-12-1-18-10-18-24 0-14 8-24 21-24 6 0 11 2 15 7V67Zm-10 26c-8 0-12 5-12 13s4 13 12 13 12-5 12-13-4-13-12-13Z"/>
+  <path fill="#FF551F" d="M211 104c0-14 10-24 25-24 14 0 24 10 27 22l-34 19c7 2 13-1 18-6l13 10c-6 8-14 12-25 12-15 0-24-12-24-33Zm18-3 17-9c-6-6-15-3-17 9Z"/>
+  <path fill="#FF551F" fill-rule="evenodd" d="M260 105c0-15 10-25 24-25 7 0 13 3 17 8v-6h20v65h-21v-7c-4 6-10 9-18 9-13 0-22-11-22-27v-17Zm31-12c-8 0-13 5-13 13s5 13 13 13 13-5 13-13-5-13-13-13Z"/>
+  <path fill="#FFFCF8" d="M289 67c12-3 22-10 31-23 2-3 5-2 4 1l-14 49-15 54c-1 4-4 5-7 4-3-1-3-4-2-7l25-75c-8 9-17 15-26 16-6 1-9-2-9-6 0-5 5-10 13-13Z"/>
 </svg>
