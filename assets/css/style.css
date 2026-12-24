@@ -663,7 +663,7 @@ p{ margin:0; color:var(--text-mute); }
 }
 .form-field textarea{ resize:vertical; min-height:130px; }
 .form-field input::placeholder,.form-field textarea::placeholder{ color:#A89E81; }
-.form-field select{ appearance:none; background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%231A1A1A' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"); background-repeat:no-repeat; background-position:right 1rem center; }
+.form-field select{ appearance:auto; }
 .form-note{ font-size:.8rem; color:var(--text-mute); }
 .honeypot{ position:absolute; left:-9999px; width:1px; height:1px; opacity:0; }
 
@@ -1044,9 +1044,7 @@ p,.lede{ color:var(--text-mute); }
 .form-field input:focus,.form-field select:focus,.form-field textarea:focus{
   border-color:var(--red); box-shadow:0 0 0 4px rgba(255,85,31,.14); outline:none;
 }
-.form-field select{
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23F7F4EF' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
-}
+.form-field select{ background-image:none; }
 .form-status{ border:1px solid rgba(255,255,255,.16); border-radius:16px; }
 .form-status.is-success{ background:rgba(249,174,44,.2); }
 .form-status.is-error{ background:rgba(255,59,0,.18); }
