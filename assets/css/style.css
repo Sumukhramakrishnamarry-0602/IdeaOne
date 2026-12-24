@@ -3,7 +3,7 @@
    Palette: Tangerine #FF551F · Vermilion #FF3B00 · Marigold #F9AE2C · Ink
    ========================================================================== */
 
-@import url('https://fonts.googleapis.com/css2?family=Anton&family=Bowlby+One&family=Instrument+Serif:ital@0;1&family=Italianno&family=JetBrains+Mono:wght@400;600&family=Outfit:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bowlby+One&family=Instrument+Serif:ital@0;1&family=Italianno&family=JetBrains+Mono:wght@400;600&family=Outfit:wght@400;500;600;700&display=swap');
 
 :root{
   /* ---- Core palette ---- */
@@ -31,7 +31,7 @@
   --border-ink: var(--ink);
 
   /* ---- Type ---- */
-  --font-display: 'Cayento', 'Bowlby One', 'Anton', Impact, 'Arial Black', sans-serif;
+  --font-display: 'Cayento', 'Bowlby One', Impact, 'Arial Black', sans-serif;
   --font-body:    'ITC Avant Garde Gothic', 'Avant Garde', 'Outfit', 'Century Gothic', sans-serif;
   --font-script:  'Symphony', 'Italianno', cursive;
   --font-serif:   'Instrument Serif', Georgia, serif;
@@ -111,8 +111,13 @@ h2{ font-size:clamp(2.1rem, 4.6vw, 3.6rem); }
 h3{ font-size:clamp(1.4rem, 2.4vw, 1.9rem); }
 h4{ font-size:1.05rem; font-weight:700; text-transform:uppercase; font-family:var(--font-body); letter-spacing:.04em; }
 
-em, .mark{
+em{
   font-family:var(--font-serif); font-style:italic; font-weight:400;
+  color:var(--red); text-transform:none; letter-spacing:0;
+  display:inline-block; transform:rotate(-2deg);
+}
+.mark{
+  font-family:var(--font-script); font-style:normal; font-weight:400;
   color:var(--red); text-transform:none; letter-spacing:0;
   display:inline-block; transform:rotate(-2deg);
 }
@@ -131,7 +136,7 @@ p{ margin:0; color:var(--text-mute); }
 
 .mono{ font-family:var(--font-mono); }
 .text-mute{ color:var(--text-mute); }
-.ital{ font-family:var(--font-serif); font-style:italic; color:var(--red); text-transform:none; }
+.ital{ font-family:var(--font-body); font-style:italic; color:var(--red); text-transform:none; }
 .sep{ color:var(--ink); opacity:.45; margin:0 .15em; font-weight:400; }
 .marquee--tagline .marquee__item .sep{ color:var(--white); opacity:.6; }
 

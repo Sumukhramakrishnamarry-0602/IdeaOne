@@ -44,7 +44,7 @@
   <!-- monogram badge, lower corner -->
   <g transform="translate(608.0,800.0)">
     <circle r="68.0" fill="#D63C1E" stroke="#1A1A1A" stroke-width="5"/>
-    <text x="0" y="24.0" text-anchor="middle" fill="#FFFDF6" font-family="Anton, sans-serif" font-size="60.0" letter-spacing="0.01em">DG</text>
+    <text x="0" y="24.0" text-anchor="middle" fill="#FFFDF6" font-family="'Bowlby One', Impact, sans-serif" font-size="60.0" letter-spacing="0.01em">DG</text>
   </g>
 
   <!-- thick frame border -->

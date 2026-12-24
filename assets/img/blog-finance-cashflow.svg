@@ -6,6 +6,6 @@
   <path d="M160,500 C300,440 440,560 580,400 C720,260 860,340 1000,220" fill="none" stroke="#1A1A1A" stroke-width="7" stroke-linecap="round"/>
   
   <rect x="36" y="796" width="313" height="40" fill="#1A1A1A"/>
-  <text x="50" y="822" font-family="Anton, sans-serif" font-size="26" fill="#F5E6A8" letter-spacing="0.02em">CONVERSION TRACKING</text>
+  <text x="50" y="822" font-family="'Bowlby One', Impact, sans-serif" font-size="26" fill="#F5E6A8" letter-spacing="0.02em">CONVERSION TRACKING</text>
   <text x="50" y="852" font-family="JetBrains Mono, monospace" font-size="14" font-weight="700" fill="#D63C1E">ANALYTICS — RATE OVER REVENUE</text>
 </svg>

@@ -11,6 +11,6 @@
   <circle cx="600" cy="540" r="22" fill="#2D6E5E" stroke="#1A1A1A" stroke-width="5"/>
   
   <rect x="36" y="796" width="238" height="40" fill="#1A1A1A"/>
-  <text x="50" y="822" font-family="Anton, sans-serif" font-size="26" fill="#F5E6A8" letter-spacing="0.02em">SPACE &amp; MENU</text>
+  <text x="50" y="822" font-family="'Bowlby One', Impact, sans-serif" font-size="26" fill="#F5E6A8" letter-spacing="0.02em">SPACE &amp; MENU</text>
   <text x="50" y="852" font-family="JetBrains Mono, monospace" font-size="14" font-weight="700" fill="#D63C1E">LOCAL PHOTO + VIDEO CONCEPT</text>
 </svg>

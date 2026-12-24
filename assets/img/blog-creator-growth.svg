@@ -9,6 +9,6 @@
   <circle cx="600" cy="420" r="50" fill="#1A1A1A" stroke="#FFFDF6" stroke-width="5"/>
   
   <rect x="36" y="796" width="238" height="40" fill="#1A1A1A"/>
-  <text x="50" y="822" font-family="Anton, sans-serif" font-size="26" fill="#F5E6A8" letter-spacing="0.02em">CREATOR GROWTH</text>
+  <text x="50" y="822" font-family="'Bowlby One', Impact, sans-serif" font-size="26" fill="#F5E6A8" letter-spacing="0.02em">CREATOR GROWTH</text>
   <text x="50" y="852" font-family="JetBrains Mono, monospace" font-size="14" font-weight="700" fill="#D63C1E">GROWTH — AUDIENCE TO SYSTEM</text>
 </svg>

@@ -6,6 +6,6 @@
   <polyline points="170,460 320,380 470,420 620,280 770,320 920,180" fill="none" stroke="#D63C1E" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
   
   <rect x="36" y="796" width="253" height="40" fill="#1A1A1A"/>
-  <text x="50" y="822" font-family="Anton, sans-serif" font-size="26" fill="#F5E6A8" letter-spacing="0.02em">GROWTH STRATEGY</text>
+  <text x="50" y="822" font-family="'Bowlby One', Impact, sans-serif" font-size="26" fill="#F5E6A8" letter-spacing="0.02em">GROWTH STRATEGY</text>
   <text x="50" y="852" font-family="JetBrains Mono, monospace" font-size="14" font-weight="700" fill="#D63C1E">GROWTH — ONE THESIS, NINETY DAYS</text>
 </svg>
