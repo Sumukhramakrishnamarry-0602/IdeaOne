@@ -3,7 +3,7 @@
    Palette: Tangerine #FF551F · Vermilion #FF3B00 · Marigold #F9AE2C · Ink
    ========================================================================== */
 
-@import url('https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Serif:ital@0;1&family=Jost:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Bowlby+One&family=Instrument+Serif:ital@0;1&family=Italianno&family=JetBrains+Mono:wght@400;600&family=Outfit:wght@400;500;600;700&display=swap');
 
 :root{
   /* ---- Core palette ---- */
@@ -31,9 +31,11 @@
   --border-ink: var(--ink);
 
   /* ---- Type ---- */
-  --font-display: 'Cayento', 'Anton', Impact, 'Arial Black', sans-serif;
-  --font-body:    'ITC Avant Garde Gothic', 'Avant Garde', 'Century Gothic', 'Jost', sans-serif;
-  --font-mark:    'Symphony', 'Instrument Serif', Georgia, serif;
+  --font-display: 'Cayento', 'Bowlby One', 'Anton', Impact, 'Arial Black', sans-serif;
+  --font-body:    'ITC Avant Garde Gothic', 'Avant Garde', 'Outfit', 'Century Gothic', sans-serif;
+  --font-script:  'Symphony', 'Italianno', cursive;
+  --font-serif:   'Instrument Serif', Georgia, serif;
+  --font-mark:    var(--font-script);
   --font-mono:    'JetBrains Mono', monospace;
 
   /* ---- Layout ---- */
@@ -94,7 +96,7 @@ button{ font-family:inherit; cursor:pointer; }
    Typography
    ========================================================================== */
 h1,h2,h3,h4{
-  font-family:var(--font-display);
+  font-family:var(--font-body);
   font-weight:400;
   text-transform:uppercase;
   line-height:0.92;
@@ -102,13 +104,15 @@ h1,h2,h3,h4{
   margin:0;
   color:var(--ink);
 }
+h1{ font-family:var(--font-display); font-weight:400; letter-spacing:.005em; }
+h2,h3{ font-weight:700; letter-spacing:-.02em; line-height:1.08; }
 h1{ font-size:clamp(2.8rem, 7vw, 6.2rem); }
 h2{ font-size:clamp(2.1rem, 4.6vw, 3.6rem); }
 h3{ font-size:clamp(1.4rem, 2.4vw, 1.9rem); }
 h4{ font-size:1.05rem; font-weight:700; text-transform:uppercase; font-family:var(--font-body); letter-spacing:.04em; }
 
 em, .mark{
-  font-family:var(--font-mark); font-style:normal; font-weight:400;
+  font-family:var(--font-serif); font-style:italic; font-weight:400;
   color:var(--red); text-transform:none; letter-spacing:0;
   display:inline-block; transform:rotate(-2deg);
 }
@@ -127,7 +131,7 @@ p{ margin:0; color:var(--text-mute); }
 
 .mono{ font-family:var(--font-mono); }
 .text-mute{ color:var(--text-mute); }
-.ital{ font-family:var(--font-display); color:var(--red); text-transform:none; }
+.ital{ font-family:var(--font-serif); font-style:italic; color:var(--red); text-transform:none; }
 .sep{ color:var(--ink); opacity:.45; margin:0 .15em; font-weight:400; }
 .marquee--tagline .marquee__item .sep{ color:var(--white); opacity:.6; }
 
@@ -222,7 +226,7 @@ p{ margin:0; color:var(--text-mute); }
 
 .logo{
   display:flex; align-items:center; gap:.55rem;
-  font-family:var(--font-display); font-weight:400; font-size:1.3rem; letter-spacing:.01em; text-transform:uppercase;
+  font-family:var(--font-body); font-weight:700; font-size:1.3rem; letter-spacing:.01em; text-transform:uppercase;
 }
 .logo .mark-icon{ width:30px; height:30px; flex-shrink:0; }
 .logo .mark-icon path{ stroke:var(--ink); }
@@ -328,7 +332,7 @@ p{ margin:0; color:var(--text-mute); }
 .stats-bar .grid{ grid-template-columns:repeat(4,1fr); gap:1rem; }
 .stat{ text-align:left; border-left:3px solid var(--ink); padding-left:1.1rem; }
 .stat:first-child{ border-left:none; padding-left:0; }
-.stat__num{ font-family:var(--font-display); font-size:clamp(1.7rem,3.2vw,2.6rem); color:var(--ink); display:block; }
+.stat__num{ font-family:var(--font-body); font-weight:700; font-size:clamp(1.7rem,3.2vw,2.6rem); color:var(--ink); display:block; }
 .stat__num .accent{ color:var(--red); }
 .stat__label{ font-size:.8rem; color:var(--text-mute); font-weight:600; text-transform:uppercase; letter-spacing:.01em; }
 
@@ -366,7 +370,7 @@ p{ margin:0; color:var(--text-mute); }
 .marquee__track{ display:flex; gap:clamp(2rem,5vw,3.5rem); width:max-content; animation:scroll 32s linear infinite; padding:.9rem 0; }
 .marquee:hover .marquee__track{ animation-play-state:paused; }
 .marquee__item{
-  font-family:var(--font-display); font-size:clamp(1.1rem,2.2vw,1.5rem); text-transform:uppercase;
+  font-family:var(--font-body); font-weight:700; font-size:clamp(1.1rem,2.2vw,1.5rem); text-transform:uppercase;
   color:var(--paper); letter-spacing:.02em; white-space:nowrap; display:flex; align-items:center; gap:.7rem;
 }
 .marquee__item::before{ content:"★"; color:var(--red); font-size:.8rem; }
@@ -492,10 +496,10 @@ p{ margin:0; color:var(--text-mute); }
   position:absolute; bottom:0; left:0; right:0;
   background:var(--ink); border-top:var(--line) solid var(--ink); padding:1rem 1.2rem;
 }
-.founder__tag .name{ font-family:var(--font-display); color:var(--paper); font-size:1.3rem; text-transform:uppercase; }
+.founder__tag .name{ font-family:var(--font-body); font-weight:700; color:var(--paper); font-size:1.3rem; text-transform:uppercase; }
 .founder__tag .role{ font-size:.78rem; color:var(--red); font-family:var(--font-mono); font-weight:700; margin-top:.2rem; text-transform:uppercase; letter-spacing:.05em; }
 .founder__quote{ margin:1.6rem 0; padding:1.2rem 1.4rem; border:2.5px solid var(--ink); background:var(--yellow); position:relative; }
-.founder__quote::before{ content:"\201C"; position:absolute; top:-22px; left:14px; font-family:var(--font-display); font-size:3.5rem; color:var(--ink); line-height:1; }
+.founder__quote::before{ content:"\201C"; position:absolute; top:-22px; left:14px; font-family:var(--font-serif); font-size:3.5rem; color:var(--ink); line-height:1; }
 .founder__quote p{ font-family:var(--font-mark); font-size:clamp(1.1rem,1.6vw,1.35rem); color:var(--ink); line-height:1.5; }
 
 /* Founder portrait (compact) used in work/info-card */
@@ -523,14 +527,14 @@ p{ margin:0; color:var(--text-mute); }
 
 .values-grid{ grid-template-columns:repeat(4,1fr); margin-top:clamp(2.5rem,5vw,3.6rem); }
 .value-card{ padding:1.4rem 0 0; border-top:3px solid var(--ink); }
-.value-card .num{ font-family:var(--font-display); font-size:1.6rem; color:var(--red); margin-bottom:.6rem; display:block; }
+.value-card .num{ font-family:var(--font-body); font-weight:700; font-size:1.6rem; color:var(--red); margin-bottom:.6rem; display:block; }
 .value-card h4{ margin-bottom:.5rem; color:var(--ink); }
 .value-card p{ font-size:.92rem; }
 
 .team-grid{ grid-template-columns:repeat(4,1fr); margin-top:clamp(2.5rem,5vw,3.6rem); }
 .team-card__img{ aspect-ratio:1; overflow:hidden; border:var(--line) solid var(--ink); margin-bottom:.9rem; background:var(--white); box-shadow:5px 5px 0 var(--ink); }
 .team-card__img img{ width:100%; height:100%; object-fit:cover; }
-.team-card .name{ font-family:var(--font-display); font-size:1.1rem; text-transform:uppercase; color:var(--ink); }
+.team-card .name{ font-family:var(--font-body); font-weight:700; font-size:1.1rem; text-transform:uppercase; color:var(--ink); }
 .team-card .role{ font-size:.78rem; color:var(--red); font-family:var(--font-mono); font-weight:700; margin-top:.25rem; text-transform:uppercase; letter-spacing:.04em; }
 .section--ink .team-card .name, .section--alt .team-card .name{ color:var(--paper); }
 
@@ -583,8 +587,8 @@ p{ margin:0; color:var(--text-mute); }
   content:"Most popular"; position:absolute; top:-2px; right:-2px; font-family:var(--font-mono); font-size:.7rem; font-weight:700;
   letter-spacing:.06em; text-transform:uppercase; color:var(--white); background:var(--red); border:2px solid var(--ink); padding:.35rem .8rem;
 }
-.price-card__name{ font-family:var(--font-display); font-size:1.1rem; text-transform:uppercase; color:var(--ink); margin-bottom:.8rem; }
-.price-card__price{ font-family:var(--font-display); font-size:clamp(1.7rem,2.8vw,2.1rem); margin-bottom:.3rem; text-transform:none; color:var(--ink); }
+.price-card__name{ font-family:var(--font-body); font-weight:700; font-size:1.1rem; text-transform:uppercase; color:var(--ink); margin-bottom:.8rem; }
+.price-card__price{ font-family:var(--font-body); font-weight:700; font-size:clamp(1.7rem,2.8vw,2.1rem); margin-bottom:.3rem; text-transform:none; color:var(--ink); }
 .price-card__price span{ font-family:var(--font-mono); font-size:.82rem; color:var(--text-mute); font-weight:600; }
 .price-card__desc{ font-size:.9rem; margin-bottom:1.5rem; min-height:3.2em; font-weight:500; color:var(--text-mute); }
 .price-card ul{ display:flex; flex-direction:column; gap:.65rem; margin-bottom:1.8rem; flex:1; }
@@ -605,7 +609,7 @@ p{ margin:0; color:var(--text-mute); }
 .case-card__meta .client{ font-family:var(--font-mono); font-size:.76rem; letter-spacing:.06em; text-transform:uppercase; color:var(--text-mute); font-weight:700; }
 .case-card__body h3{ margin-bottom:.6rem; font-size:1.4rem; color:var(--ink); }
 .case-card__result{ display:flex; gap:1.6rem; margin-top:1.3rem; padding-top:1.3rem; border-top:2px dotted #B8AC85; }
-.case-card__result .num{ font-family:var(--font-display); font-size:1.5rem; color:var(--red); display:block; }
+.case-card__result .num{ font-family:var(--font-body); font-weight:700; font-size:1.5rem; color:var(--red); display:block; }
 .case-card__result .lbl{ font-size:.76rem; color:var(--text-mute); margin-top:.2rem; font-weight:600; text-transform:uppercase; }
 .case-card__toggle{
   margin-top:1.3rem; display:flex; align-items:center; gap:.6rem; font-size:.86rem; font-weight:700; color:var(--ink);
@@ -761,7 +765,7 @@ p{ margin:0; color:var(--text-mute); }
     align-items:flex-start; justify-content:center; gap:1.5rem; padding:0 clamp(1.25rem,6vw,3rem); transform:translateX(100%);
     transition:transform var(--t-med) var(--ease); z-index:550; }
   .nav__links.is-open{ transform:translateX(0); }
-  .nav__links a{ font-family:var(--font-display); font-size:2.2rem; text-transform:uppercase; }
+  .nav__links a{ font-family:var(--font-body); font-size:2.2rem; text-transform:uppercase; }
   .nav__links a::after{ display:none; }
   .menu-toggle{ display:flex; }
   .nav__actions > a.btn{ display:none; }

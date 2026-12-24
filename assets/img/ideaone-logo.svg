@@ -3,6 +3,6 @@
   <path d="M95 405 145 389 95 450Z" fill="#FF551F"/>
   <path d="M246 210c-26 9-60 45-86 82-29 42-27 72 3 77 30 5 75-27 133-66" fill="none" stroke="#FF551F" stroke-width="25" stroke-linecap="round"/>
   <circle cx="329" cy="141" r="19" fill="#FF551F"/>
-  <text x="278" y="352" fill="#FF551F" font-family="Cayento, Anton, Impact, 'Arial Black', sans-serif" font-size="278" font-weight="900" letter-spacing="-22">dea</text>
+  <text x="278" y="352" fill="#FF551F" font-family="Cayento, 'Bowlby One', Anton, Impact, 'Arial Black', sans-serif" font-size="278" font-weight="900" letter-spacing="-22">dea</text>
   <path d="M756 190c62-15 101-48 128-107 4-9 8-25 15-26 9-1 10 9 6 22l-77 281c-5 18-12 30-25 29-11-1-12-9-7-24l66-199c-27 30-57 47-83 50-18 2-29-7-28-17 1-5 3-8 5-9Z" fill="#FFFCF8"/>
 </svg>
